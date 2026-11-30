@@ -1,8 +1,8 @@
-%global commit 1510fcf
-%global datetimever 2026112904131510fcf
+%global commit 8317cf4
+%global datetimever 2026113004478317cf4
 
 Name: shadps4-git
-Version: 2026112904131510fcf
+Version: 2026113004478317cf4
 Release: 1%{?dist}
 Summary: shadPS4 is an early PlayStation 4 emulator.
 
@@ -65,6 +65,9 @@ git submodule update --init --recursive
 %{_bindir}/shadps4
 
 %changelog
+* Mon Nov 30 2026 GitHub Actions <actions@github.com> - 2026113004478317cf4-1
+- Auto-update to shadPS4 commit 8317cf4
+
 * Sun Nov 29 2026 GitHub Actions <actions@github.com> - 2026112904131510fcf-1
 - Auto-update to shadPS4 commit 1510fcf
 
